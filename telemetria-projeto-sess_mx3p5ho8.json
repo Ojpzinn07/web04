@@ -1,0 +1,877 @@
+{
+  "schema": "BuscaWeb-Site-Telemetry",
+  "exportedAt": "2026-11-30T20:07:27.654Z",
+  "seoMeta": {
+    "title": "Academia Next Level | Musculação e qualidade de vida",
+    "metaDescription": "Conheça a Academia Next Level e conquiste seus objetivos com equipamentos de qualidade, acompanhamento profissional e planos acessíveis.",
+    "canonical": "https://seusite.com.br/academia-next-level-musculacao",
+    "htmlLang": "pt-BR",
+    "hasViewport": true,
+    "h1Count": 1,
+    "h2Count": 3,
+    "h3Count": 6,
+    "totalImages": 0,
+    "imagesWithoutAlt": 0,
+    "hasSchemaJsonLd": true,
+    "ctaCount": 12,
+    "wordCount": 334
+  },
+  "eventos": [
+    {
+      "sessao": "sess_mx3oxzs4",
+      "tipo": "page_view",
+      "timestamp": 1796068722536,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Academia Next Level | Musculação e qualidade de vida"
+      }
+    },
+    {
+      "sessao": "sess_mx3oxzs4",
+      "tipo": "time_on_section",
+      "timestamp": 1796068722628,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3oxzs4",
+      "tipo": "exit",
+      "timestamp": 1796068728745,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "duracao_total_s": 6,
+        "scroll_max": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "page_view",
+      "timestamp": 1796069072313,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "titulo": "Academia Next Level | Musculação e qualidade de vida"
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "time_on_section",
+      "timestamp": 1796069072421,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 0,
+      "dados": {
+        "secao": "hero",
+        "duracao_s": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "scroll",
+      "timestamp": 1796069075557,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 371,
+      "dados": {
+        "profundidade": 25
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "time_on_section",
+      "timestamp": 1796069075593,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 394,
+      "dados": {
+        "secao": "destaques",
+        "duracao_s": 3
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "time_on_section",
+      "timestamp": 1796069076324,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 986,
+      "dados": {
+        "secao": "conteudo",
+        "duracao_s": 1
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "scroll",
+      "timestamp": 1796069076857,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1461,
+      "dados": {
+        "profundidade": 100
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069103718,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 544,
+        "y": 126,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_start",
+      "timestamp": 1796069106225,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {}
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069111525,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 588,
+        "y": 224,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069121045,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 626,
+        "y": 316,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069122303,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 280,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "cta_click",
+      "timestamp": 1796069124783,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 680,
+        "y": 559
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069124784,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 680,
+        "y": 559,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_submit",
+      "timestamp": 1796069124785,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "nome_mascarado": "carol ***",
+        "email_mascarado": "ca***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Matrícula / Inscrição",
+        "persona_hint": "iniciante",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069126333,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 522,
+        "y": 127,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069130349,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 645,
+        "y": 221,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069138685,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 634,
+        "y": 298,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069139463,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 280,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069142933,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 655,
+        "y": 376,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069144189,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 362,
+        "y": 434,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "cta_click",
+      "timestamp": 1796069145445,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 610,
+        "y": 553
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069145446,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 610,
+        "y": 553,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_submit",
+      "timestamp": 1796069145447,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "nome_mascarado": "marcos ***",
+        "email_mascarado": "ma***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Matrícula / Inscrição",
+        "persona_hint": "iniciante",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069146606,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 532,
+        "y": 150,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069153133,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 625,
+        "y": 207,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069163990,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 585,
+        "y": 305,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069165496,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 280,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069166030,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 604,
+        "y": 382,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069169167,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 362,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "cta_click",
+      "timestamp": 1796069170215,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 679,
+        "y": 549
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069170216,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 679,
+        "y": 549,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_submit",
+      "timestamp": 1796069170217,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "nome_mascarado": "fred ***",
+        "email_mascarado": "fr***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Matrícula / Inscrição",
+        "persona_hint": "objetivo_massa",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069171621,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 476,
+        "y": 147,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069183141,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 663,
+        "y": 227,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069196981,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 475,
+        "y": 300,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069200583,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 280,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069201647,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 625,
+        "y": 385,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069204295,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 362,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "cta_click",
+      "timestamp": 1796069205389,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 672,
+        "y": 547
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069205390,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 672,
+        "y": 547,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_submit",
+      "timestamp": 1796069205392,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "nome_mascarado": "paula ***",
+        "email_mascarado": "pa***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Acompanhamento profissional",
+        "persona_hint": "objetivo_saude",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069206365,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 585,
+        "y": 132,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069215157,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 560,
+        "y": 232,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069224279,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 607,
+        "y": 295,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069227071,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 280,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069227925,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 609,
+        "y": 363,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069229167,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 430,
+        "y": 362,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "cta_click",
+      "timestamp": 1796069230678,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "track": "form-submit",
+        "texto": "Enviar agora →",
+        "x": 645,
+        "y": 543
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "click",
+      "timestamp": 1796069230679,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "x": 645,
+        "y": 543,
+        "scrollY": 1363
+      }
+    },
+    {
+      "sessao": "sess_mx3p5ho8",
+      "tipo": "form_submit",
+      "timestamp": 1796069230680,
+      "url": "https://ojpzinn07.github.io/web04/",
+      "viewport": {
+        "w": 1366,
+        "h": 633
+      },
+      "scrollY": 1363,
+      "dados": {
+        "nome_mascarado": "romildo ***",
+        "email_mascarado": "ro***@gmail.com",
+        "telefone_mascarado": "—",
+        "servico": "Suporte / Outro",
+        "persona_hint": "experiente",
+        "tem_mensagem": false,
+        "tamanho_mensagem": 0
+      }
+    }
+  ]
+}
